@@ -145,8 +145,8 @@
 ## Polymorphism
 
 > Formal Definition:      Polymorphism is the provision of a single interface, to entities of different types or the use of a single 
->    \t\t  symbol to represent multiple different types. The concept is borrowed from a principle in biology where an 
->    \t\t                  organism or species can have many different forms or stages.
+>                         symbol to represent multiple different types. The concept is borrowed from a principle in biology where an 
+>                         organism or species can have many different forms or stages.
 > 
 > Comprehension Example:  Overloading or overriding functions.
 > 
@@ -155,11 +155,57 @@
 
 ## Private 
 
-> Formal Definition: 
+> Formal Definition: Private is a keyword that specifies access level and provides programmers with some control over which variables and methods are hidden in a class. Variables and methods defined with the private keyword may be accessed only by other methods within the class and cannot be accessed by derived classes.
 > 
-> Comprehension Example: 
+> Comprehension Example: Imagine a family with a cookie jar, that they have out in their kitchen, with a secret false-bottom that only the parent knows about. When guests come over they can open the lid and grab a cookie, but only the parent can eat the best cookies at the bottom. 
 > 
-> Simple Definition: 
+> Simple Definition: Member variables and methods can be defined as private in a class. This means that only methods inside of that class can access them.
+
+
+## Protected
+
+> Formal Definition: Only the current class and subclasses (and sometimes also same-package classes) of this class will have access to the field or method.
+> 
+> Comprehension Example: Using the last example in private, this time the children of the parent also know about the false bottom and can eat the cookies. 
+> 
+> Simple Definition: The same as private accept that derived classes have access to the protected methods and methods. 
+
+
+## Public 
+
+> Formal Definition: Any class can refer to the field or call the method.
+> 
+> Comprehension Example: Using the cookie jar example from public and protected, it would be like there is no false bottom and everyone that walked into the house could get the good cookies too. 
+> 
+> Simple Definition: All member variables and methods can be accessed inside and outside of the class using an instance of the class. 
+
+
+## Pure Virtual
+
+> Formal Definition: A pure virtual function is a member function of base class whose only declaration is provided in base class and should be defined in derived class otherwise derived class also becomes abstract.
+> 
+> Comprehension Example: A parent buying something from Ikea then having their kid put it together. 
+> 
+> Simple Definition: When a method in a base class is set equal to zero. 
+
+
+## Static Member
+
+> Formal Definition: a variable that has been allocated "statically", meaning that its lifetime (or "extent") is the entire run of the program. This is in contrast to shorter-lived automatic variables, whose storage is stack allocated and deallocated on the call stack; and in contrast to objects, whose storage is dynamically allocated and deallocated in heap memory.
+> 
+> Comprehension Example: Friends playing on the same Minecraft server would be a example of a static member because what ever one player does in the world will affect everyones game. 
+> 
+> Simple Definition: An instance of a member variable that all instances of the class share. 
+
+
+## Static Method
+
+> Formal Definition: A static method (or static function) is a method defined as a member of an object but is accessible directly from an API object's constructor, rather than from an object instance created via the constructor.
+> 
+> Comprehension Example: An example could be a workout plan that was made for trainer to teach their clients. And a random person, not having exercise experience, uses that workout without a trainer. 
+> 
+> Simple Definition: A static method can be accessed by any class without having an instance of the class, containing the method, created. 
+
 
 
 
@@ -177,3 +223,6 @@ https://en.wikipedia.org/wiki/Member_variable
 https://whatis.techtarget.com/definition/method
 https://www.definitions.net/definition/multiple+inheritance
 https://caml.inria.fr/pub/docs/oreilly-book/html/book-ora140.html
+https://www.techopedia.com/definition/24015/private
+https://stackoverflow.com/questions/1020749/what-are-public-private-and-protected-in-object-oriented-programming
+https://www.geeksforgeeks.org/difference-between-virtual-function-and-pure-virtual-function-in-c/
