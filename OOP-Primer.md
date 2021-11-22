@@ -144,11 +144,22 @@
 
 ## Polymorphism
 
-> Formal Definition: Polymorphism is the provision of a single interface, to entities of different types or the use of a single symbol to represent multiple different types. The concept is borrowed from a principle in biology where an organism or species can have many different forms or stages.
+> Formal Definition:      Polymorphism is the provision of a single interface, to entities of different types or the use of a single 
+>                         symbol to represent multiple different types. The concept is borrowed from a principle in biology where an 
+>                         organism or species can have many different forms or stages.
 > 
-> Comprehension Example: Overloading or overriding functions.
+> Comprehension Example:  Overloading or overriding functions.
 > 
-> Simple Definition: The ability to handle multiple cases in different ways.
+> Simple Definition:      The ability to handle multiple cases in different ways.
+
+
+## Private 
+
+> Formal Definition: 
+> 
+> Comprehension Example: 
+> 
+> Simple Definition: 
 
 
 
