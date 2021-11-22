@@ -202,11 +202,18 @@
 
 > Formal Definition: A static method (or static function) is a method defined as a member of an object but is accessible directly from an API object's constructor, rather than from an object instance created via the constructor.
 > 
-> Comprehension Example: An example could be a workout plan that was made for trainer to teach their clients. And a random person, not having exercise experience, uses that workout without a trainer. 
+> Comprehension Example: An example could be a workout plan that was made for trainer to teach their clients. And a random person, not > having exercise experience, uses that workout without a trainer. 
 > 
 > Simple Definition: A static method can be accessed by any class without having an instance of the class, containing the method, created. 
 
 
+## Virtual
+
+> Formal Definition: A virtual function is a member function which is declared within a base class and is re-defined(Overridden) by a derived class. When you refer to a derived class object using a pointer or a reference to the base class, you can call a virtual function for that object and execute the derived class’s version of the function. Virtual functions ensure that the correct function is called for an object, regardless of the type of reference (or pointer) used for function call. They are mainly used to achieve Runtime polymorphism
+> 
+> Comprehension Example: Asking someone to punch you in the face. 
+> 
+> Simple Definition: The virtual keyword needs to be in front of methods that are going to be overridden and a pointer is traversing between the base class in derived classes. This will activate Runtime Polymorphism and is saying that the class method expects to be overridden. 
 
 
 
@@ -226,3 +233,5 @@ https://caml.inria.fr/pub/docs/oreilly-book/html/book-ora140.html
 https://www.techopedia.com/definition/24015/private
 https://stackoverflow.com/questions/1020749/what-are-public-private-and-protected-in-object-oriented-programming
 https://www.geeksforgeeks.org/difference-between-virtual-function-and-pure-virtual-function-in-c/
+https://developer.mozilla.org/en-US/docs/Glossary/Static_method> 
+https://www.geeksforgeeks.org/virtual-function-cpp/
