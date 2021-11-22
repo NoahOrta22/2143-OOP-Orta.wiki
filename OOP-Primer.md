@@ -11,17 +11,23 @@
 
 > Formal Definition: Abstraction is used to hide background details or any unnecessary implementation about the data so that users only see the required information. It is one of the most important and essential features of object-oriented programming.
 >
-> Comprehension Example: When you put your clothes in the washer, you don't need to know how the machine washes your clothes. You only need to how how to put the detergent in and press a button. This is similar to abstraction because it presents a simple procedure for the user to follow with keeping everything else hidden. 
+> Comprehension Example: When you put your clothes in the washer, you don't need to know how the machine washes your clothes. You only need to how how to put the detergent in and press a button. This is similar to abstraction because it presents a simple procedure for the user to follow with keeping everything else hidden. Anytime you see a simple interface covering a more complex system, you should think "abstraction".
 >
 > Simple definition: Interacting with a simple interface without knowing all the underlying implementation. 
 
+
+
 ## Attributes / Properties
 
-> Formal Definition: Attributes allow the programmer to specify additional information to the compiler to enforce constraints(conditions), optimize certain pieces of code or do some specific code generation. In simple terms, an attribute acts as an annotation or a note to the compiler which provides additional information about the code for optimization purposes and enforcing certain conditions on it.
+> Formal Definition:       Attributes allow the programmer to specify additional information to the compiler to enforce
+>                          constraints(conditions), optimize certain pieces of code or do some specific code generation. In simple terms,
+>                          an attribute acts as an annotation or a note to the compiler which provides additional information about the
+>                          code for optimization purposes and enforcing certain conditions on it.
 >
-> Comprehension Example: A detailed recipe for a dish. You are saying exactly how you want it to be made and what to expect, even though other ways would work too. 
+> Comprehension Example:   A detailed recipe for a dish. You are saying exactly how you want it to be made and what to expect, even though
+>                          other ways would work too. 
 >
-> Simple Definition: Putting your own constraints on code and telling it what to except. 
+> Simple Definition:       Putting your own constraints on code and telling it what to except. 
 
 ## Class
 
