@@ -133,6 +133,24 @@
 > Simple Definition: An instance of a class. 
 
 
+## Overloading
+
+> Formal Definition: Function overloading or method overloading is the ability to create multiple functions of the same name with different implementations. Calls to an overloaded function will run a specific implementation of that function appropriate to the context of the call, allowing one function call to perform different tasks depending on context.
+> 
+> Comprehension Example: 
+>
+> Simple Definition: A function with different parameters than the one with the same name. 
+
+
+## Polymorphism
+
+> Formal Definition: Polymorphism is the provision of a single interface, to entities of different types or the use of a single symbol to represent multiple different types. The concept is borrowed from a principle in biology where an organism or species can have many different forms or stages.
+> 
+> Comprehension Example: Overloading or overriding functions.
+> 
+> Simple Definition: The ability to handle multiple cases in different ways.
+
+
 
 
 #### Citations for definitions
