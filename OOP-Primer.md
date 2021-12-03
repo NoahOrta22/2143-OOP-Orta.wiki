@@ -29,6 +29,14 @@
 >
 > Simple Definition:       Putting your own constraints on code and telling it what to except. 
 
+```cpp
+int f(int i)[[expects:i > 0]]
+{
+    // Code
+}
+
+```
+
 ## Class
 
 > Formal Definition: A class in C++ is the building block, that leads to Object-Oriented programming. It is a user-defined data type, which holds its own data members and member functions, which can be accessed and used by creating an instance of that class. A C++ class is like a blueprint for an object.
