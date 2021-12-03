@@ -200,6 +200,15 @@ int main() {
 > 
 > Simple Definition: A variable declared in a class. 
 
+```cpp
+class A {
+
+  int num;       //
+  string name;   //   examples of member variables
+  char c;        //
+
+}
+```
 
 ## Method
 
@@ -208,7 +217,9 @@ int main() {
 > Comprehension Example: The act of answering the phone in the previous examples since everyone (the objects) answers their phone (the method). 
 >
 > Simple Definition: A function declared in a class. 
+```cpp
 
+```
 
 ## Multiple Inheritance
 
