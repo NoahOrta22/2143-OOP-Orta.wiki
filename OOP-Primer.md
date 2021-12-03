@@ -77,6 +77,14 @@ class A {
 > 
 > Simple Definition: Using an instance of a different object or objects inside of your class to build upon what you already have. 
 
+```cpp
+class A {
+
+}
+class B {
+  A a;     // a class A object created in class B
+}
+
 
 ## Constructor
 
@@ -85,6 +93,16 @@ class A {
 > Comprehension Example: Doing a warm up before a workout to get your body ready. 
 >
 > Simple Definition: A method that is ran when an instance of that class or struct is created. It has the same name as the class with no return type. It can also be overloaded.
+
+```cpp
+class A {
+  public: 
+
+  A() {
+    cout << "Instance of "A" created\n";
+  }
+}
+```
 
 
 ## Encapsulation
