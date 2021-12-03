@@ -45,6 +45,18 @@ int f(int i)[[expects:i > 0]]
 >
 >Simple Definition: A dynamic data type made by a programmer. 
 
+```cpp 
+class A {
+  private: 
+
+  public:
+
+    class A(){
+
+    }
+}
+
+```
 
 ## Class Variable
 
