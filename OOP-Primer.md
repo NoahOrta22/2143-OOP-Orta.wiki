@@ -221,6 +221,18 @@ class A {
 > Simple Definition: A function declared in a class. 
 ```cpp
 
+class Person {
+  private: 
+
+    int age = 20;
+
+  public: 
+
+    getAge() {
+      return age;
+    }
+}
+
 ```
 
 ## Multiple Inheritance
@@ -230,7 +242,19 @@ class A {
 > Comprehension Example: A child get both their mom's and dad's genes. 
 >
 > Simple Definition: A class that inherits from multiple classes. 
+```cpp
+class A {
 
+}
+
+class B {
+
+}
+
+class C: public A, public B {
+
+}
+```
 
 ## Object
 
@@ -239,6 +263,18 @@ class A {
 > Comprehension Example: People are instances, or objects, or the Human Race. 
 >
 > Simple Definition: An instance of a class. 
+
+```cpp
+class Person {
+
+}
+
+int main() {
+
+  Person dave;
+
+} 
+```
 
 
 ## Overloading
@@ -249,6 +285,22 @@ class A {
 >
 > Simple Definition: A function with different parameters than the one with the same name. 
 
+```cpp
+class Person {
+
+  int age; 
+
+  public: 
+
+    Person() {
+      age = 0;
+    }
+    Person(int a) {
+      age = a; 
+    }
+
+}
+```
 
 ## Polymorphism
 
@@ -260,6 +312,22 @@ class A {
 > 
 > Simple Definition:      The ability to handle multiple cases in different ways.
 
+```cpp
+    friend ofstream &operator<<(ofstream& out, const MyVector& vector) {
+
+      node* temp = vector.head; //  pointer to traverse the list
+
+      //  Printing out to the terminal
+      out << "[";
+      while(temp->next != nullptr) {
+        out << temp->data << ", ";
+        temp = temp->next;
+      }
+      out << temp->data << "]";
+
+      return out;
+    }
+```
 
 ## Private 
 
@@ -268,7 +336,14 @@ class A {
 > Comprehension Example: Imagine a family with a cookie jar, that they have out in their kitchen, with a secret false-bottom that only the parent knows about. When guests come over they can open the lid and grab a cookie, but only the parent can eat the best cookies at the bottom. 
 > 
 > Simple Definition: Member variables and methods can be defined as private in a class. This means that only methods inside of that class can access them.
+```cpp
+class A {
+  private: 
 
+    int x;   // can't be accessed outside of the class
+
+}
+```
 
 ## Protected
 
@@ -277,7 +352,14 @@ class A {
 > Comprehension Example: Using the last example in private, this time the children of the parent also know about the false bottom and can eat the cookies. 
 > 
 > Simple Definition: The same as private accept that derived classes have access to the protected methods and methods. 
+```cpp
+class A {
+  protected: 
 
+    int x;   // can't be accessed outside of the class unless it's a subclass
+
+}
+```
 
 ## Public 
 
@@ -286,7 +368,14 @@ class A {
 > Comprehension Example: Using the cookie jar example from public and protected, it would be like there is no false bottom and everyone that walked into the house could get the good cookies too. 
 > 
 > Simple Definition: All member variables and methods can be accessed inside and outside of the class using an instance of the class. 
+```cpp
+class A {
+  public: 
 
+    int x;   // can be accessed anywhere
+
+}
+```
 
 ## Pure Virtual
 
@@ -295,7 +384,20 @@ class A {
 > Comprehension Example: A parent buying something from Ikea then having their kid put it together. 
 > 
 > Simple Definition: When a method in a base class is set equal to zero. 
+```cpp
+class A {
+  public:
 
+    virtual int addNum() = 0;
+}
+class B {
+public:
+
+    virtual int addNum() {
+      ...
+    }
+}
+```
 
 ## Static Member
 
@@ -304,7 +406,13 @@ class A {
 > Comprehension Example: Friends playing on the same Minecraft server would be a example of a static member because what ever one player does in the world will affect everyones game. 
 > 
 > Simple Definition: An instance of a member variable that all instances of the class share. 
-
+```cpp
+class A {
+  public: 
+    
+    static int x; 
+}
+```
 
 ## Static Method
 
@@ -313,7 +421,15 @@ class A {
 > Comprehension Example: An example could be a workout plan that was made for trainer to teach their clients. And a random person, not > having exercise experience, uses that workout without a trainer. 
 > 
 > Simple Definition: A static method can be accessed by any class without having an instance of the class, containing the method, created. 
+```cpp
+class A {
+  public:
 
+    static int addNum() {
+      ...
+    }
+}
+```
 
 ## Virtual
 
@@ -322,6 +438,25 @@ class A {
 > Comprehension Example: Asking someone to punch you in the face. 
 > 
 > Simple Definition: The virtual keyword needs to be in front of methods that are going to be overridden and a pointer is traversing between the base class in derived classes. This will activate Runtime Polymorphism and is saying that the class method expects to be overridden. 
+
+```cpp 
+class A {
+  public: 
+
+    virtual void print() {
+      ...
+    }
+}
+
+class B: public A {
+  public:
+
+    void print() {
+      ...
+    }
+
+}
+```
 
 
 
