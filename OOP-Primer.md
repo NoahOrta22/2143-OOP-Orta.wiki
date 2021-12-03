@@ -14,7 +14,9 @@
 > Comprehension Example: When you put your clothes in the washer, you don't need to know how the machine washes your clothes. You only need to how how to put the detergent in and press a button. This is similar to abstraction because it presents a simple procedure for the user to follow with keeping everything else hidden. Anytime you see a simple interface covering a more complex system, you should think "abstraction".
 >
 > Simple definition: Interacting with a simple interface without knowing all the underlying implementation. 
-
+```
+Please insert the equation that you want to be solved: 
+```
 
 
 ## Attributes / Properties
