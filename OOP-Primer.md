@@ -55,7 +55,6 @@ class A {
 
     }
 }
-
 ```
 
 ## Class Variable
@@ -84,7 +83,7 @@ class A {
 class B {
   A a;     // a class A object created in class B
 }
-
+```
 
 ## Constructor
 
@@ -98,6 +97,7 @@ class B {
 class A {
   public: 
 
+  // The constructor for class A
   A() {
     cout << "Instance of "A" created\n";
   }
@@ -113,14 +113,43 @@ class A {
 >
 > Simple Definition: Bundling up similar data and functions but also hiding data that does not need to be seen by the user. 
 
+```cpp
+class A {
+  private:
+
+  int x; 
+  int y;  //these variables can't be accessed from outside of the class
+  int z;
+
+  public: 
+}
+
+```
+
 
 ## Friends
 
 > Formal Definiton: A friend class can access private and protected members of other class in which it is declared as friend. It is sometimes useful to allow a particular class to access private members of other class.
 > 
-> Comprehension Example:  ... in the words of Griffin ... "friends can access each others privates". 
+> Comprehension Example: "friends can access each others privates". 
 > 
 > Simple Definition: A class's friend can access their private data members and methods. But the other class also has to befriend the class for it to work the other way around. 
+
+```cpp
+class A {
+  private:
+  
+    int x = 5;
+
+  public: 
+
+  friend class B;  // class B will have access to class A's privates
+}
+
+class B {
+  ...
+}
+```
 
 
 ## Inheritance
@@ -131,6 +160,17 @@ class A {
 > 
 > Simple Definition: Classes can inherit their parent class(es)'s member variable's and objects that are either public or protected. 
 
+```cpp
+class A {
+
+}
+
+// class B will inherit class A's public methods and data members
+class B: public A{
+
+}
+```
+
 
 ## Instance Variable
 
@@ -139,6 +179,17 @@ class A {
 > Comprehension Example: Everyone having a phone, but everyone having their own separate phone. 
 > 
 > Simple Definition: When a class is created the instance of that class has its own variables that store data which are separate from other instances of that class; unless the variable is static. 
+
+
+```cpp
+int main() {
+
+  int x;    //
+            // instance variables
+  Point P;  //
+
+}
+```
 
 
 ## Member Variable
